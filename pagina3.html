@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Blog - Neymar Jr.</title>
+<link rel="stylesheet" href="static/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">Neymar Jr.</a>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="pagina1.html">Perfil</a>
+        <a href="pagina2.html">Galería</a>
+        <!-- marca "Blog" como activo -->
+        <a class="active" href="pagina3.html">Blog</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Encabezado del Blog -->
+    <section id="blog-hero" style="text-align:center;padding:18px 0 8px;">
+      <h1 style="color:var(--primary-dark);font-size:2rem;margin-bottom:6px;">Blog Profesional — Pasos en su carrera</h1>
+      <p class="lead" style="color:var(--muted);max-width:820px;margin:0 auto;">
+        Aquí encontrarás tres etapas destacadas en la carrera de Neymar: sus inicios, su paso por Europa y su etapa en PSG.
+        Cada entrada tiene un botón "Leer más" que dirige a la fuente externa.
+      </p>
+    </section>
+
+    <!-- seccion principal del blog -->
+    <section id="blog" class="blog-list" style="margin-top:18px;">
+
+      <article class="blog-post slide-up">
+        <a href="inicios en el santos.PNG" target="_blank" rel="noopener">
+          <img src="inicios en el santos.PNG" alt="Inicios" loading="lazy">
+        </a>
+        <div class="post-body">
+          <h2>Inicios en Santos FC</h2>
+          <p>Neymar se formó en la cantera de Santos, donde explotó como promesa mundial. Durante esos años mostró un regate y una visión de juego que lo catapultaron al estrellato.</p>
+          <a class="leer-mas" href="https://es.wikipedia.org/wiki/Neymar" target="_blank" rel="noopener">Leer más</a>
+        </div>
+      </article>
+
+      <article class="blog-post slide-up">
+        <a href="Exitos en barcelona.PNG" target="_blank" rel="noopener">
+          <img src="Exitos en barcelona.PNG" alt="Barcelona" loading="lazy">
+        </a>
+        <div class="post-body">
+          <h2>Éxito en FC Barcelona</h2>
+          <p>En Barcelona formó tridente con Messi y Suárez, conquistando la Champions League 2015 y consolidando su nivel europeo.</p>
+          <a class="leer-mas" href="https://www.fcbarcelona.com" target="_blank" rel="noopener">Leer más</a>
+        </div>
+      </article>
+
+      <article class="blog-post slide-up">
+        <a href="neymar6.PNG" target="_blank" rel="noopener">
+          <img src="neymar6.PNG" alt="PSG" loading="lazy">
+        </a>
+        <div class="post-body">
+          <h2>Paris Saint-Germain y retos</h2>
+          <p>La etapa en PSG trajo títulos nacionales y grandes actuaciones, aunque también desafíos por lesiones y expectativas europeas.</p>
+          <a class="leer-mas" href="https://en.psg.fr" target="_blank" rel="noopener">Leer más</a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Boton "volver arriba" -->
+    <div style="text-align:right;margin-top:18px;">
+      <button id="backToTop" style="background:var(--primary);color:#fff;padding:8px 12px;border-radius:8px;border:none;cursor:pointer;">
+        ↑ Volver arriba
+      </button>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year4"></span> - Anjelo Cabrera</p>
+  </footer>
+
+<script src="static/script.js"></script>
+
+<!-- Fallback: si IntersectionObserver no funciona, mostramos los posts -->
+<script>
+  (function(){
+    // si IntersectionObserver no soportado, añadimos visible a las entradas slide-up
+    if (!('IntersectionObserver' in window)) {
+      document.querySelectorAll('.slide-up').forEach(function(el){
+        el.classList.add('visible');
+      });
+    }
+
+    // Boton volver arriba
+    var btn = document.getElementById('backToTop');
+    if (btn) {
+      btn.addEventListener('click', function(){
+        window.scrollTo({top:0,behavior:'smooth'});
+      });
+    }
+
+    // Asegurarse de que, al cargar, si JS del observer (script.js) ya corrió y no activó,
+    // forzamos la animación por si algún elemento quedó sin la clase visible:
+    window.addEventListener('load', function(){
+      setTimeout(function(){
+        document.querySelectorAll('.slide-up').forEach(function(el){
+          if (!el.classList.contains('visible')) el.classList.add('visible');
+        });
+      }, 800);
+    });
+  })();
+</script>
+
+</body>
+</html>

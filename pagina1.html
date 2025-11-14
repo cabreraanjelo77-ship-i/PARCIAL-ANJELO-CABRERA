@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Perfil - Neymar Jr.</title>
+  <link rel="stylesheet" href="static/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">Neymar Jr.</a>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="pagina1.html">Perfil</a>
+        <a href="pagina2.html">Galería</a>
+        <a href="pagina3.html">Blog</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container profile-page">
+    <section class="profile-top">
+      <!-- Foto de perfil usando tu PNG (clic abre la imagen) -->
+      <a href="Neymar 1.PNG" target="_blank" rel="noopener">
+        <img class="profile-photo" src="Neymar 1.PNG" alt="Neymar Jr.">
+      </a>
+      <div class="bio">
+        <h1>Neymar Jr. (Neymar da Silva Santos Júnior)</h1>
+        <p><strong>Fecha de nacimiento:</strong> 5 de febrero de 1992 — <strong>Posición:</strong> Delantero / Extremo</p>
+        <p>Breve biografía: Neymar es un futbolista brasileño conocido por su regate, creatividad y capacidad goleadora. Comenzó su carrera en Santos FC y luego jugó en FC Barcelona y Paris Saint-Germain, ganando múltiples títulos a nivel de clubes y con la selección brasileña.</p>
+      </div>
+    </section>
+
+    <section class="career-table">
+      <h2>Trayectoria — Tabla 3 columnas x 5 filas</h2>
+      <table class="simple-table" aria-label="Trayectoria de Neymar">
+        <thead>
+          <tr><th>Año</th><th>Club</th><th>Logro relevante</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2009–2013</td><td>Santos FC</td><td>Copa Libertadores 2011</td></tr>
+          <tr><td>2013–2017</td><td>FC Barcelona</td><td>Champions League 2015, LaLiga</td></tr>
+          <tr><td>2017–2024</td><td>Paris Saint-Germain</td><td>Múltiples ligas y copas nacionales</td></tr>
+          <tr><td>2024–2025</td><td>PSG / Transferencias</td><td>Participación en competiciones internacionales</td></tr>
+          <tr><td>Selección</td><td>Brasil</td><td>Participaciones en Copa América y Mundial</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="contact-profile">
+      <h2>Contacto / Redes sociales</h2>
+      <p>Iconos animados (cambian de color al pasar el cursor):</p>
+      <div class="social-icons large">
+        <a class="soc-icon" href="https://www.instagram.com/neymarjr/" target="_blank" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5z"/><circle cx="12" cy="12" r="3"/></svg>
+        </a>
+        <a class="soc-icon" href="https://twitter.com/neymarjr" target="_blank" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M22 5.9c-.7.3-1.5.5-2.3.6a4 4 0 00-6.8 3v.4A11 11 0 013 5.2a4 4 0 001.2 5.4 4 4 0 01-1.8-.5v.1a4 4 0 003.2 3.9 4 4 0 01-1.8.1 4 4 0 003.7 2.8A8 8 0 012 19.5 11 11 0 009.3 21c7.5 0 11.6-6.2 11.6-11.6v-.5A8 8 0 0022 5.9z"/></svg>
+        </a>
+        <a class="soc-icon" href="https://www.facebook.com/neymarjr" target="_blank" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M22 12a10 10 0 10-11.6 9.9v-7H8.4v-2.9h2V9.1c0-2 1.2-3.1 3-3.1.9 0 1.8.1 1.8.1v2h-1c-1 0-1.3.6-1.3 1.2v1.5h2.3l-.4 2.9h-1.9v7A10 10 0 0022 12z"/></svg>
+        </a>
+      </div>
+
+      <p>Ver currículum: <a href="neymar_cv.pdf" target="_blank">neymar_cv.pdf</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year2"></span> - Anjelo Cabrera</p>
+  </footer>
+
+<script src="static/script.js"></script>
+</body>
+</html>

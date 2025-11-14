@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Inicio - Neymar Jr. — Portfolio</title>
+  <link rel="stylesheet" href="static/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">Neymar Jr.</a>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="pagina1.html">Perfil</a>
+        <a href="pagina2.html">Galería</a>
+        <a href="pagina3.html">Blog</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="rotating-text">Neymar Jr. — Futbolista</h1>
+      <p class="lead">Bienvenido al mini-portfolio sobre Neymar Jr.: biografía, galería, y blog profesional.</p>
+
+      <div class="buttons-row main-buttons">
+        <!-- 5 botones animados solicitados -->
+        <a class="animated-btn btn-1" href="pagina1.html">Perfil Profesional</a>
+        <a class="animated-btn btn-2" href="pagina2.html">Galería de Imágenes</a>
+        <a class="animated-btn btn-3" href="pagina3.html">Blog Profesional</a>
+        <a class="animated-btn btn-4" href="https://es.wikipedia.org/wiki/Neymar" target="_blank" rel="noopener">Wiki (externo)</a>
+        <a class="animated-btn btn-5" href="#contacto">Contacto</a>
+      </div>
+
+      <div class="intro-cards">
+        <div class="card hover-grow">
+          <h3>Perfil</h3>
+          <p>Breve biografía y trayectoria (ver Perfil).</p>
+        </div>
+        <div class="card cycle-box">
+          <h3>Galería</h3>
+          <p>Imágenes y animaciones.</p>
+        </div>
+        <div class="card speed-text">
+          <h3>Blog</h3>
+          <p>Pasos y clubes con animación de entrada.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+      <h2>Contacto y redes</h2>
+      <p>Sigue a Neymar (enlaces oficiales y fanpages):</p>
+      <div class="social-icons">
+        <!-- SVG icons animated on hover -->
+        <a class="soc-icon" href="https://www.instagram.com/neymarjr/" target="_blank" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5z"/><circle cx="12" cy="12" r="3"/></svg>
+        </a>
+        <a class="soc-icon" href="https://twitter.com/neymarjr" target="_blank" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M22 5.9c-.7.3-1.5.5-2.3.6a4 4 0 00-6.8 3v.4A11 11 0 013 5.2a4 4 0 001.2 5.4 4 4 0 01-1.8-.5v.1a4 4 0 003.2 3.9 4 4 0 01-1.8.1 4 4 0 003.7 2.8A8 8 0 012 19.5 11 11 0 009.3 21c7.5 0 11.6-6.2 11.6-11.6v-.5A8 8 0 0022 5.9z"/></svg>
+        </a>
+        <a class="soc-icon" href="https://www.facebook.com/neymarjr" target="_blank" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M22 12a10 10 0 10-11.6 9.9v-7H8.4v-2.9h2V9.1c0-2 1.2-3.1 3-3.1.9 0 1.8.1 1.8.1v2h-1c-1 0-1.3.6-1.3 1.2v1.5h2.3l-.4 2.9h-1.9v7A10 10 0 0022 12z"/></svg>
+        </a>
+      </div>
+
+      <p class="small">Currículum en PDF: <a href="neymar_cv.pdf" target="_blank">Descargar CV (PDF)</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> - Parcial — Anjelo Cabrera</p>
+  </footer>
+
+<script src="static/script.js"></script>
+</body>
+</html>
